@@ -70,7 +70,7 @@ gensim==4.3.3
 gguf==0.17.1
 graphrag==2.6.0
 # Editable install with no version control (graphreader==0.0.1)
--e /home/dllab/LLM/KGRAG/external/GraphReader
+# -e /home/dllab/LLM/KGRAG/external/GraphReader
 graspologic==3.4.4
 graspologic-native==1.2.5
 greenlet==3.2.3
@@ -101,7 +101,7 @@ jsonschema-specifications==2025.9.1
 jupyter_client==8.6.3
 jupyter_core==5.8.1
 kaleido==1.1.0
--e git+ssh://git@github.com/CHUNG-JiSeong/KGRAG.git@3393647c9662cf56ab504a5b1e9f41c1be7f884f#egg=KGRAG
+# -e git+ssh://git@github.com/CHUNG-JiSeong/KGRAG.git@3393647c9662cf56ab504a5b1e9f41c1be7f884f#egg=KGRAG
 kiwisolver==1.4.9
 lance-namespace==0.0.6
 lance-namespace-urllib3-client==0.0.17
